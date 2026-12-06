@@ -1,0 +1,60 @@
+
+
+[
+  {
+      "id": 1,
+      "name": "Ahmed Khan",
+      "category": "Plumbing",
+      "rating": 4.9,
+      "price": 1500,
+      "location": "Gulshan-e-Iqbal, Karachi",
+      "experience": "5 years"
+  },
+  {
+      "id": 2,
+      "name": "Ali Raza",
+      "category": "Electrical",
+      "rating": 4.8,
+      "price": 2000,
+      "location": "Johar, Karachi",
+      "experience": "7 years"
+  },
+  {
+      "id": 3,
+      "name": "Usman Ahmed",
+      "category": "Cleaning",
+      "rating": 4.7,
+      "price": 1200,
+      "location": "Gulistan-e-Johar, Karachi",
+      "experience": "4 years"
+  },
+  {
+      "id": 4,
+      "name": "Hassan Ali",
+      "category": "AC Repair",
+      "rating": 4.9,
+      "price": 2500,
+      "location": "Gulshan-e-Iqbal, Karachi",
+      "experience": "8 years"
+  },
+  {
+      "id": 5,
+      "name": "Bilal Ahmed",
+      "category": "Painting",
+      "rating": 4.6,
+      "price": 3000,
+      "location": "PECHS, Karachi",
+      "experience": "6 years"
+  },
+  {
+      "id": 6,
+      "name": "Hamza Malik",
+      "category": "Carpentry",
+      "rating": 4.8,
+      "price": 1800,
+      "location": "North Nazimabad, Karachi",
+      "experience": "5 years"
+  }
+]
+
+  
